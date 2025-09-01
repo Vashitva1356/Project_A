@@ -1,0 +1,71 @@
+/* Reset browser defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+  line-height: 1.6;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Main container */
+#main {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Title */
+#title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Image container */
+#img-div {
+  margin: 20px auto;
+}
+
+#image {
+  display: block;         /* Required */
+  max-width: 100%;        /* Required */
+  height: auto;           /* Required */
+  margin: 0 auto;         /* Centers the image */
+  border-radius: 6px;
+}
+
+#img-caption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Tribute info section */
+#tribute-info {
+  margin: 30px 0;
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* Tribute link */
+#tribute-link {
+  display: inline-block;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #0066cc;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+#tribute-link:hover {
+  text-decoration: underline;
+}

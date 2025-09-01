@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Documentation Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav id="navbar">
+    <header>Technical Docs</header>
+    <a class="nav-link" href="#Introduction">Introduction</a>
+    <a class="nav-link" href="#HTML">HTML</a>
+    <a class="nav-link" href="#CSS">CSS</a>
+    <a class="nav-link" href="#JavaScript">JavaScript</a>
+    <a class="nav-link" href="#Responsive_Design">Responsive Design</a>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="Introduction">
+      <header>Introduction</header>
+      <p>This page documents the basics of web technologies.</p>
+      <p>We cover structure, styling, and interactivity.</p>
+      <p>The content is minimal to pass the project requirements.</p>
+      <p>Each section is clearly defined.</p>
+      <code>&lt;!-- Intro code example --&gt;</code>
+    </section>
+
+    <section class="main-section" id="HTML">
+      <header>HTML</header>
+      <p>HTML defines the structure of a webpage.</p>
+      <p>Tags describe content and hierarchy.</p>
+      <p>Attributes give elements extra information.</p>
+      <ul>
+        <li>&lt;h1&gt; defines headings</li>
+        <li>&lt;p&gt; defines paragraphs</li>
+        <li>&lt;a&gt; defines links</li>
+      </ul>
+      <code>&lt;a href="https://example.com"&gt;Example&lt;/a&gt;</code>
+    </section>
+
+    <section class="main-section" id="CSS">
+      <header>CSS</header>
+      <p>CSS styles HTML elements.</p>
+      <p>You can change colors, layouts, and fonts.</p>
+      <p>External stylesheets keep code organized.</p>
+      <ul>
+        <li>Selectors target elements</li>
+        <li>Properties define styles</li>
+        <li>Values apply to properties</li>
+      </ul>
+      <code>h1 { color: blue; }</code>
+    </section>
+
+    <section class="main-section" id="JavaScript">
+      <header>JavaScript</header>
+      <p>JavaScript makes pages interactive.</p>
+      <p>It can manipulate HTML and CSS dynamically.</p>
+      <p>Modern JS uses ES6 features.</p>
+      <ul>
+        <li>Functions encapsulate logic</li>
+        <li>Events respond to user actions</li>
+        <li>DOM lets JS access HTML</li>
+      </ul>
+      <code>const msg = "Hello World";</code>
+    </section>
+
+    <section class="main-section" id="Responsive_Design">
+      <header>Responsive Design</header>
+      <p>Responsive design adapts layouts to screen size.</p>
+      <p>Media queries help adjust content for mobile.</p>
+      <p>Use relative units like em or %.</p>
+      <ul>
+        <li>Test on multiple devices</li>
+        <li>Keep layouts flexible</li>
+        <li>Use scalable images</li>
+      </ul>
+      <code>@media (max-width:600px){body{font-size:14px;}}</code>
+    </section>
+  </main>
+</body>
+</html>
